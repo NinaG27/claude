@@ -16,6 +16,20 @@ cd claude
 - `README.md` — this file
 - `hello.py` — a simple example script
 
+## Usage
+
+Run the example script:
+
+```bash
+python hello.py
+```
+
+You should see:
+
+```
+Hello, world!
+```
+
 ## Requirements
 
 - Python 3.8+
